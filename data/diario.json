@@ -845,9 +845,9 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  2,
                            "stock":  1559,
-                           "diferencia":  1559
+                           "diferencia":  1557
                        },
                        {
                            "fecha":  "28-11-2026",
@@ -1499,9 +1499,9 @@
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  5,
                            "stock":  150,
-                           "diferencia":  150
+                           "diferencia":  145
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -1715,9 +1715,9 @@
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  4,
                            "stock":  1187,
-                           "diferencia":  1187
+                           "diferencia":  1183
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -1925,9 +1925,9 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  7,
                            "stock":  219,
-                           "diferencia":  219
+                           "diferencia":  212
                        },
                        {
                            "fecha":  "28-11-2026",
@@ -2141,9 +2141,9 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  5,
                            "stock":  938,
-                           "diferencia":  938
+                           "diferencia":  933
                        },
                        {
                            "fecha":  "28-11-2026",
@@ -2357,15 +2357,15 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  13,
                            "stock":  1398,
-                           "diferencia":  1398
+                           "diferencia":  1385
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  22,
                            "stock":  1398,
-                           "diferencia":  1398
+                           "diferencia":  1376
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -2573,9 +2573,9 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  26,
                            "stock":  116,
-                           "diferencia":  116
+                           "diferencia":  90
                        },
                        {
                            "fecha":  "28-11-2026",
@@ -3005,9 +3005,9 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  1,
                            "stock":  127,
-                           "diferencia":  127
+                           "diferencia":  126
                        },
                        {
                            "fecha":  "28-11-2026",
@@ -3221,15 +3221,15 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  11,
                            "stock":  131,
-                           "diferencia":  131
+                           "diferencia":  120
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  11,
                            "stock":  131,
-                           "diferencia":  131
+                           "diferencia":  120
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -3437,21 +3437,21 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  5,
                            "stock":  1254,
-                           "diferencia":  1254
+                           "diferencia":  1249
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  6,
                            "stock":  1254,
-                           "diferencia":  1254
+                           "diferencia":  1248
                        },
                        {
                            "fecha":  "29-11-2026",
-                           "consumo":  0,
+                           "consumo":  93,
                            "stock":  1254,
-                           "diferencia":  1254
+                           "diferencia":  1161
                        }
                    ]
     },
@@ -3659,9 +3659,9 @@
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  1,
                            "stock":  174,
-                           "diferencia":  174
+                           "diferencia":  173
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -4301,9 +4301,9 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  30,
                            "stock":  594,
-                           "diferencia":  594
+                           "diferencia":  564
                        },
                        {
                            "fecha":  "28-11-2026",
@@ -4733,9 +4733,9 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  5,
                            "stock":  131,
-                           "diferencia":  131
+                           "diferencia":  126
                        },
                        {
                            "fecha":  "28-11-2026",
@@ -5165,15 +5165,15 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  1,
                            "stock":  263,
-                           "diferencia":  263
+                           "diferencia":  262
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  10,
                            "stock":  263,
-                           "diferencia":  263
+                           "diferencia":  253
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -5381,9 +5381,9 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  9,
                            "stock":  1776,
-                           "diferencia":  1776
+                           "diferencia":  1767
                        },
                        {
                            "fecha":  "28-11-2026",
@@ -5819,9 +5819,9 @@
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  20,
                            "stock":  816,
-                           "diferencia":  816
+                           "diferencia":  796
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -6035,9 +6035,9 @@
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  3,
                            "stock":  283,
-                           "diferencia":  283
+                           "diferencia":  280
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -6245,9 +6245,9 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  7,
                            "stock":  439,
-                           "diferencia":  439
+                           "diferencia":  432
                        },
                        {
                            "fecha":  "28-11-2026",
@@ -6461,15 +6461,15 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  5,
                            "stock":  202,
-                           "diferencia":  202
+                           "diferencia":  197
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  1,
                            "stock":  202,
-                           "diferencia":  202
+                           "diferencia":  201
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -6677,15 +6677,15 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  2,
                            "stock":  696,
-                           "diferencia":  696
+                           "diferencia":  694
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  37,
                            "stock":  696,
-                           "diferencia":  696
+                           "diferencia":  659
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -7541,15 +7541,15 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  8,
                            "stock":  804,
-                           "diferencia":  804
+                           "diferencia":  796
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  7,
                            "stock":  804,
-                           "diferencia":  804
+                           "diferencia":  797
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -7763,9 +7763,9 @@
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  5,
                            "stock":  189,
-                           "diferencia":  189
+                           "diferencia":  184
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -7973,9 +7973,9 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  215,
                            "stock":  491,
-                           "diferencia":  491
+                           "diferencia":  276
                        },
                        {
                            "fecha":  "28-11-2026",
@@ -8189,15 +8189,15 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  9,
                            "stock":  262,
-                           "diferencia":  262
+                           "diferencia":  253
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  14,
                            "stock":  262,
-                           "diferencia":  262
+                           "diferencia":  248
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -8405,9 +8405,9 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  4,
                            "stock":  1193,
-                           "diferencia":  1193
+                           "diferencia":  1189
                        },
                        {
                            "fecha":  "28-11-2026",
@@ -8621,9 +8621,9 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  6,
                            "stock":  442,
-                           "diferencia":  442
+                           "diferencia":  436
                        },
                        {
                            "fecha":  "28-11-2026",
@@ -8837,21 +8837,21 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  59,
                            "stock":  194,
-                           "diferencia":  194
+                           "diferencia":  135
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  20,
                            "stock":  194,
-                           "diferencia":  194
+                           "diferencia":  174
                        },
                        {
                            "fecha":  "29-11-2026",
-                           "consumo":  0,
+                           "consumo":  7,
                            "stock":  194,
-                           "diferencia":  194
+                           "diferencia":  187
                        }
                    ]
     },
@@ -9059,15 +9059,15 @@
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  40,
                            "stock":  1127,
-                           "diferencia":  1127
+                           "diferencia":  1087
                        },
                        {
                            "fecha":  "29-11-2026",
-                           "consumo":  0,
+                           "consumo":  73,
                            "stock":  1127,
-                           "diferencia":  1127
+                           "diferencia":  1054
                        }
                    ]
     },
@@ -9269,15 +9269,15 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  8,
                            "stock":  1147,
-                           "diferencia":  1147
+                           "diferencia":  1139
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  11,
                            "stock":  1147,
-                           "diferencia":  1147
+                           "diferencia":  1136
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -9701,15 +9701,15 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  2,
                            "stock":  282,
-                           "diferencia":  282
+                           "diferencia":  280
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  5,
                            "stock":  282,
-                           "diferencia":  282
+                           "diferencia":  277
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -10133,15 +10133,15 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  56,
                            "stock":  45,
-                           "diferencia":  45
+                           "diferencia":  -11
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  21,
                            "stock":  45,
-                           "diferencia":  45
+                           "diferencia":  24
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -10355,9 +10355,9 @@
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  1,
                            "stock":  144,
-                           "diferencia":  144
+                           "diferencia":  143
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -10787,9 +10787,9 @@
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  8,
                            "stock":  207,
-                           "diferencia":  207
+                           "diferencia":  199
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -10997,15 +10997,15 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  56,
                            "stock":  1378,
-                           "diferencia":  1378
+                           "diferencia":  1322
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  55,
                            "stock":  1378,
-                           "diferencia":  1378
+                           "diferencia":  1323
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -11213,15 +11213,15 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  5,
                            "stock":  33,
-                           "diferencia":  33
+                           "diferencia":  28
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  4,
                            "stock":  33,
-                           "diferencia":  33
+                           "diferencia":  29
                        },
                        {
                            "fecha":  "29-11-2026",
@@ -11429,15 +11429,15 @@
                        },
                        {
                            "fecha":  "27-11-2026",
-                           "consumo":  0,
+                           "consumo":  2,
                            "stock":  1265,
-                           "diferencia":  1265
+                           "diferencia":  1263
                        },
                        {
                            "fecha":  "28-11-2026",
-                           "consumo":  0,
+                           "consumo":  127,
                            "stock":  1265,
-                           "diferencia":  1265
+                           "diferencia":  1138
                        },
                        {
                            "fecha":  "29-11-2026",

@@ -37,6 +37,13 @@
                               "consumo":  234,
                               "stock":  850,
                               "diferencia":  616
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  0,
+                              "stock":  850,
+                              "diferencia":  850
                           }
                       ]
     },
@@ -78,6 +85,13 @@
                               "consumo":  88,
                               "stock":  233,
                               "diferencia":  145
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  1,
+                              "stock":  233,
+                              "diferencia":  232
                           }
                       ]
     },
@@ -116,6 +130,13 @@
                           {
                               "desde":  "23-11-2026",
                               "hasta":  "29-11-2026",
+                              "consumo":  0,
+                              "stock":  8,
+                              "diferencia":  8
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
                               "consumo":  0,
                               "stock":  8,
                               "diferencia":  8
@@ -160,6 +181,13 @@
                               "consumo":  285,
                               "stock":  1559,
                               "diferencia":  1274
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  15,
+                              "stock":  1559,
+                              "diferencia":  1544
                           }
                       ]
     },
@@ -198,6 +226,13 @@
                           {
                               "desde":  "23-11-2026",
                               "hasta":  "29-11-2026",
+                              "consumo":  0,
+                              "stock":  0,
+                              "diferencia":  0
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
                               "consumo":  0,
                               "stock":  0,
                               "diferencia":  0
@@ -242,6 +277,13 @@
                               "consumo":  0,
                               "stock":  1000,
                               "diferencia":  1000
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  0,
+                              "stock":  1000,
+                              "diferencia":  1000
                           }
                       ]
     },
@@ -283,6 +325,13 @@
                               "consumo":  24,
                               "stock":  150,
                               "diferencia":  126
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  12,
+                              "stock":  150,
+                              "diferencia":  138
                           }
                       ]
     },
@@ -324,6 +373,13 @@
                               "consumo":  9,
                               "stock":  1187,
                               "diferencia":  1178
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  6,
+                              "stock":  1187,
+                              "diferencia":  1181
                           }
                       ]
     },
@@ -365,6 +421,13 @@
                               "consumo":  42,
                               "stock":  219,
                               "diferencia":  177
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  15,
+                              "stock":  219,
+                              "diferencia":  204
                           }
                       ]
     },
@@ -406,6 +469,13 @@
                               "consumo":  15,
                               "stock":  938,
                               "diferencia":  923
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  6,
+                              "stock":  938,
+                              "diferencia":  932
                           }
                       ]
     },
@@ -447,6 +517,13 @@
                               "consumo":  109,
                               "stock":  1398,
                               "diferencia":  1289
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  5,
+                              "stock":  1398,
+                              "diferencia":  1393
                           }
                       ]
     },
@@ -488,6 +565,13 @@
                               "consumo":  42,
                               "stock":  116,
                               "diferencia":  74
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  3,
+                              "stock":  116,
+                              "diferencia":  113
                           }
                       ]
     },
@@ -526,6 +610,13 @@
                           {
                               "desde":  "23-11-2026",
                               "hasta":  "29-11-2026",
+                              "consumo":  0,
+                              "stock":  278,
+                              "diferencia":  278
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
                               "consumo":  0,
                               "stock":  278,
                               "diferencia":  278
@@ -570,6 +661,13 @@
                               "consumo":  24,
                               "stock":  127,
                               "diferencia":  103
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  0,
+                              "stock":  127,
+                              "diferencia":  127
                           }
                       ]
     },
@@ -611,6 +709,13 @@
                               "consumo":  22,
                               "stock":  131,
                               "diferencia":  109
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  3,
+                              "stock":  131,
+                              "diferencia":  128
                           }
                       ]
     },
@@ -652,6 +757,13 @@
                               "consumo":  213,
                               "stock":  1254,
                               "diferencia":  1041
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  309,
+                              "stock":  1254,
+                              "diferencia":  945
                           }
                       ]
     },
@@ -693,6 +805,13 @@
                               "consumo":  234,
                               "stock":  174,
                               "diferencia":  -60
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  1,
+                              "stock":  174,
+                              "diferencia":  173
                           }
                       ]
     },
@@ -731,6 +850,13 @@
                           {
                               "desde":  "23-11-2026",
                               "hasta":  "29-11-2026",
+                              "consumo":  0,
+                              "stock":  5,
+                              "diferencia":  5
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
                               "consumo":  0,
                               "stock":  5,
                               "diferencia":  5
@@ -775,6 +901,13 @@
                               "consumo":  105,
                               "stock":  122,
                               "diferencia":  17
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  0,
+                              "stock":  122,
+                              "diferencia":  122
                           }
                       ]
     },
@@ -816,6 +949,13 @@
                               "consumo":  51,
                               "stock":  594,
                               "diferencia":  543
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  5,
+                              "stock":  594,
+                              "diferencia":  589
                           }
                       ]
     },
@@ -857,6 +997,13 @@
                               "consumo":  151,
                               "stock":  2371,
                               "diferencia":  2220
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  1,
+                              "stock":  2371,
+                              "diferencia":  2370
                           }
                       ]
     },
@@ -898,6 +1045,13 @@
                               "consumo":  49,
                               "stock":  131,
                               "diferencia":  82
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  2,
+                              "stock":  131,
+                              "diferencia":  129
                           }
                       ]
     },
@@ -939,6 +1093,13 @@
                               "consumo":  193,
                               "stock":  627,
                               "diferencia":  434
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  0,
+                              "stock":  627,
+                              "diferencia":  627
                           }
                       ]
     },
@@ -980,6 +1141,13 @@
                               "consumo":  31,
                               "stock":  263,
                               "diferencia":  232
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  5,
+                              "stock":  263,
+                              "diferencia":  258
                           }
                       ]
     },
@@ -1021,6 +1189,13 @@
                               "consumo":  153,
                               "stock":  1776,
                               "diferencia":  1623
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  33,
+                              "stock":  1776,
+                              "diferencia":  1743
                           }
                       ]
     },
@@ -1062,6 +1237,13 @@
                               "consumo":  163,
                               "stock":  1489,
                               "diferencia":  1326
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  0,
+                              "stock":  1489,
+                              "diferencia":  1489
                           }
                       ]
     },
@@ -1103,6 +1285,13 @@
                               "consumo":  82,
                               "stock":  816,
                               "diferencia":  734
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  66,
+                              "stock":  816,
+                              "diferencia":  750
                           }
                       ]
     },
@@ -1144,6 +1333,13 @@
                               "consumo":  24,
                               "stock":  283,
                               "diferencia":  259
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  2,
+                              "stock":  283,
+                              "diferencia":  281
                           }
                       ]
     },
@@ -1185,6 +1381,13 @@
                               "consumo":  56,
                               "stock":  439,
                               "diferencia":  383
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  16,
+                              "stock":  439,
+                              "diferencia":  423
                           }
                       ]
     },
@@ -1226,6 +1429,13 @@
                               "consumo":  22,
                               "stock":  202,
                               "diferencia":  180
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  0,
+                              "stock":  202,
+                              "diferencia":  202
                           }
                       ]
     },
@@ -1267,6 +1477,13 @@
                               "consumo":  358,
                               "stock":  696,
                               "diferencia":  338
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  0,
+                              "stock":  696,
+                              "diferencia":  696
                           }
                       ]
     },
@@ -1308,6 +1525,13 @@
                               "consumo":  10,
                               "stock":  541,
                               "diferencia":  531
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  36,
+                              "stock":  541,
+                              "diferencia":  505
                           }
                       ]
     },
@@ -1349,6 +1573,13 @@
                               "consumo":  193,
                               "stock":  1366,
                               "diferencia":  1173
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  161,
+                              "stock":  1366,
+                              "diferencia":  1205
                           }
                       ]
     },
@@ -1387,6 +1618,13 @@
                           {
                               "desde":  "23-11-2026",
                               "hasta":  "29-11-2026",
+                              "consumo":  0,
+                              "stock":  419,
+                              "diferencia":  419
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
                               "consumo":  0,
                               "stock":  419,
                               "diferencia":  419
@@ -1431,6 +1669,13 @@
                               "consumo":  53,
                               "stock":  804,
                               "diferencia":  751
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  7,
+                              "stock":  804,
+                              "diferencia":  797
                           }
                       ]
     },
@@ -1472,6 +1717,13 @@
                               "consumo":  19,
                               "stock":  189,
                               "diferencia":  170
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  7,
+                              "stock":  189,
+                              "diferencia":  182
                           }
                       ]
     },
@@ -1513,6 +1765,13 @@
                               "consumo":  557,
                               "stock":  491,
                               "diferencia":  -66
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  0,
+                              "stock":  491,
+                              "diferencia":  491
                           }
                       ]
     },
@@ -1554,6 +1813,13 @@
                               "consumo":  30,
                               "stock":  262,
                               "diferencia":  232
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  5,
+                              "stock":  262,
+                              "diferencia":  257
                           }
                       ]
     },
@@ -1595,6 +1861,13 @@
                               "consumo":  44,
                               "stock":  1193,
                               "diferencia":  1149
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  4,
+                              "stock":  1193,
+                              "diferencia":  1189
                           }
                       ]
     },
@@ -1636,6 +1909,13 @@
                               "consumo":  175,
                               "stock":  442,
                               "diferencia":  267
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  0,
+                              "stock":  442,
+                              "diferencia":  442
                           }
                       ]
     },
@@ -1677,6 +1957,13 @@
                               "consumo":  189,
                               "stock":  194,
                               "diferencia":  5
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  207,
+                              "stock":  194,
+                              "diferencia":  -13
                           }
                       ]
     },
@@ -1718,6 +2005,13 @@
                               "consumo":  178,
                               "stock":  1127,
                               "diferencia":  949
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  1,
+                              "stock":  1127,
+                              "diferencia":  1126
                           }
                       ]
     },
@@ -1759,6 +2053,13 @@
                               "consumo":  35,
                               "stock":  1147,
                               "diferencia":  1112
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  0,
+                              "stock":  1147,
+                              "diferencia":  1147
                           }
                       ]
     },
@@ -1797,6 +2098,13 @@
                           {
                               "desde":  "23-11-2026",
                               "hasta":  "29-11-2026",
+                              "consumo":  0,
+                              "stock":  2,
+                              "diferencia":  2
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
                               "consumo":  0,
                               "stock":  2,
                               "diferencia":  2
@@ -1841,6 +2149,13 @@
                               "consumo":  18,
                               "stock":  282,
                               "diferencia":  264
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  1,
+                              "stock":  282,
+                              "diferencia":  281
                           }
                       ]
     },
@@ -1879,6 +2194,13 @@
                           {
                               "desde":  "23-11-2026",
                               "hasta":  "29-11-2026",
+                              "consumo":  0,
+                              "stock":  0,
+                              "diferencia":  0
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
                               "consumo":  0,
                               "stock":  0,
                               "diferencia":  0
@@ -1923,6 +2245,13 @@
                               "consumo":  102,
                               "stock":  45,
                               "diferencia":  -57
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  25,
+                              "stock":  45,
+                              "diferencia":  20
                           }
                       ]
     },
@@ -1964,6 +2293,13 @@
                               "consumo":  43,
                               "stock":  144,
                               "diferencia":  101
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  62,
+                              "stock":  144,
+                              "diferencia":  82
                           }
                       ]
     },
@@ -2005,6 +2341,13 @@
                               "consumo":  2,
                               "stock":  1792,
                               "diferencia":  1790
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  0,
+                              "stock":  1792,
+                              "diferencia":  1792
                           }
                       ]
     },
@@ -2046,6 +2389,13 @@
                               "consumo":  19,
                               "stock":  207,
                               "diferencia":  188
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  0,
+                              "stock":  207,
+                              "diferencia":  207
                           }
                       ]
     },
@@ -2087,6 +2437,13 @@
                               "consumo":  401,
                               "stock":  1378,
                               "diferencia":  977
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  0,
+                              "stock":  1378,
+                              "diferencia":  1378
                           }
                       ]
     },
@@ -2128,6 +2485,13 @@
                               "consumo":  27,
                               "stock":  33,
                               "diferencia":  6
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  9,
+                              "stock":  33,
+                              "diferencia":  24
                           }
                       ]
     },
@@ -2169,6 +2533,13 @@
                               "consumo":  141,
                               "stock":  1265,
                               "diferencia":  1124
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  2,
+                              "stock":  1265,
+                              "diferencia":  1263
                           }
                       ]
     },
@@ -2210,6 +2581,13 @@
                               "consumo":  159,
                               "stock":  1229,
                               "diferencia":  1070
+                          },
+                          {
+                              "desde":  "30-11-2026",
+                              "hasta":  "06-12-2026",
+                              "consumo":  0,
+                              "stock":  1229,
+                              "diferencia":  1229
                           }
                       ]
     }

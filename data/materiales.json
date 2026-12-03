@@ -2,39 +2,24 @@
     {
         "Tipo":  "CABLE_FU_NS",
         "nombre":  "CABLE_FU_NS",
-        "Total":  10146,
-        "Tecnicos":  28,
-        "Dias":  23,
-        "PromedioPorTecnico":  362.36,
-        "PromedioDiario":  441.13,
+        "Total":  1998,
+        "Tecnicos":  14,
+        "Dias":  2,
+        "PromedioPorTecnico":  142.71,
+        "PromedioDiario":  999,
         "Codigos":  [
                         "10302530385"
                     ]
     },
     {
-        "Tipo":  "CABLE_INT_FO_NS",
-        "nombre":  "Cable Fibra Optica (interior)",
-        "Total":  5064,
-        "Tecnicos":  29,
-        "Dias":  19,
-        "PromedioPorTecnico":  174.62,
-        "PromedioDiario":  266.53,
-        "Codigos":  [
-                        "10302530359",
-                        "10302530363",
-                        "10302530378"
-                    ]
-    },
-    {
         "Tipo":  "CABLE_UTP_NS",
         "nombre":  "Cable UTP",
-        "Total":  3239,
-        "Tecnicos":  33,
-        "Dias":  27,
-        "PromedioPorTecnico":  98.15,
-        "PromedioDiario":  119.96,
+        "Total":  160,
+        "Tecnicos":  6,
+        "Dias":  2,
+        "PromedioPorTecnico":  26.67,
+        "PromedioDiario":  80,
         "Codigos":  [
-                        "10303680003",
                         "10303680012",
                         "10303680017"
                     ]
@@ -42,206 +27,165 @@
     {
         "Tipo":  "SOP_DROP_FO_NS",
         "nombre":  "Soporte Drop FO",
-        "Total":  1357,
-        "Tecnicos":  44,
-        "Dias":  29,
-        "PromedioPorTecnico":  30.84,
-        "PromedioDiario":  46.79,
+        "Total":  103,
+        "Tecnicos":  13,
+        "Dias":  2,
+        "PromedioPorTecnico":  7.92,
+        "PromedioDiario":  51.5,
         "Codigos":  [
-                        "10302520168",
-                        "10302520170"
+                        "10302520168"
                     ]
     },
     {
         "Tipo":  "DECO_IPTV_SD_S",
         "nombre":  "Decodificador IPTV SD",
-        "Total":  1347,
-        "Tecnicos":  50,
-        "Dias":  29,
-        "PromedioPorTecnico":  26.94,
-        "PromedioDiario":  46.45,
+        "Total":  58,
+        "Tecnicos":  21,
+        "Dias":  2,
+        "PromedioPorTecnico":  2.76,
+        "PromedioDiario":  29,
         "Codigos":  [
                         "10307110134",
                         "10307110155",
                         "10307110156",
-                        "10307110158",
-                        "10307110164"
+                        "10307110158"
                     ]
     },
     {
-        "Tipo":  "CONECT_CAM_FO_NS",
-        "nombre":  "Conector de Campo FO",
-        "Total":  817,
-        "Tecnicos":  50,
-        "Dias":  29,
-        "PromedioPorTecnico":  16.34,
-        "PromedioDiario":  28.17,
+        "Tipo":  "DECO_IPTV_CD_S",
+        "nombre":  "Decodificador IPTV CD",
+        "Total":  52,
+        "Tecnicos":  18,
+        "Dias":  2,
+        "PromedioPorTecnico":  2.89,
+        "PromedioDiario":  26,
         "Codigos":  [
-                        "10302520169"
+                        "10307110151"
                     ]
     },
     {
         "Tipo":  "ETQ_NFC_NS",
         "nombre":  "Etiqueta NFC",
-        "Total":  748,
-        "Tecnicos":  50,
-        "Dias":  29,
-        "PromedioPorTecnico":  14.96,
-        "PromedioDiario":  25.79,
+        "Total":  52,
+        "Tecnicos":  31,
+        "Dias":  2,
+        "PromedioPorTecnico":  1.68,
+        "PromedioDiario":  26,
         "Codigos":  [
                         "10309990378",
-                        "10309990382",
-                        "10309990384"
+                        "10309990382"
+                    ]
+    },
+    {
+        "Tipo":  "CONECT_CAM_FO_NS",
+        "nombre":  "Conector de Campo FO",
+        "Total":  47,
+        "Tecnicos":  25,
+        "Dias":  2,
+        "PromedioPorTecnico":  1.88,
+        "PromedioDiario":  23.5,
+        "Codigos":  [
+                        "10302520169"
+                    ]
+    },
+    {
+        "Tipo":  "CONECT_PRECO_FIBRA",
+        "nombre":  "CONECT_PRECO_FIBRA",
+        "Total":  27,
+        "Tecnicos":  20,
+        "Dias":  2,
+        "PromedioPorTecnico":  1.35,
+        "PromedioDiario":  13.5,
+        "Codigos":  [
+                        "10302520261"
                     ]
     },
     {
         "Tipo":  "MODEM_F_W6_S",
         "nombre":  "Modem WiFi 6",
-        "Total":  548,
-        "Tecnicos":  49,
-        "Dias":  29,
-        "PromedioPorTecnico":  11.18,
-        "PromedioDiario":  18.9,
+        "Total":  25,
+        "Tecnicos":  18,
+        "Dias":  2,
+        "PromedioPorTecnico":  1.39,
+        "PromedioDiario":  12.5,
         "Codigos":  [
                         "10306100221",
                         "10306100222"
                     ]
     },
     {
-        "Tipo":  "CONECT_PRECO_FIBRA",
-        "nombre":  "CONECT_PRECO_FIBRA",
-        "Total":  340,
-        "Tecnicos":  45,
-        "Dias":  29,
-        "PromedioPorTecnico":  7.56,
-        "PromedioDiario":  11.72,
+        "Tipo":  "MODEM_F_S",
+        "nombre":  "Modem Estandar",
+        "Total":  24,
+        "Tecnicos":  14,
+        "Dias":  2,
+        "PromedioPorTecnico":  1.71,
+        "PromedioDiario":  12,
         "Codigos":  [
-                        "10302520261"
+                        "10306100143",
+                        "10306100144",
+                        "10306100187"
                     ]
     },
     {
         "Tipo":  "AP_S",
         "nombre":  "Access Point / Repetidor",
-        "Total":  262,
-        "Tecnicos":  50,
-        "Dias":  29,
-        "PromedioPorTecnico":  5.24,
-        "PromedioDiario":  9.03,
+        "Total":  17,
+        "Tecnicos":  12,
+        "Dias":  2,
+        "PromedioPorTecnico":  1.42,
+        "PromedioDiario":  8.5,
         "Codigos":  [
                         "10307180117",
                         "10307180162"
                     ]
     },
     {
-        "Tipo":  "DECO_IPTV_CD_S",
-        "nombre":  "Decodificador IPTV CD",
-        "Total":  232,
-        "Tecnicos":  41,
-        "Dias":  19,
-        "PromedioPorTecnico":  5.66,
-        "PromedioDiario":  12.21,
-        "Codigos":  [
-                        "10307110151"
-                    ]
-    },
-    {
-        "Tipo":  "MODEM_F_S",
-        "nombre":  "Modem Estandar",
-        "Total":  187,
-        "Tecnicos":  45,
-        "Dias":  26,
-        "PromedioPorTecnico":  4.16,
-        "PromedioDiario":  7.19,
-        "Codigos":  [
-                        "10306100144",
-                        "10306100187"
-                    ]
-    },
-    {
         "Tipo":  "JUMPER_FO_NS",
         "nombre":  "Jumper Fibra Optica",
-        "Total":  159,
-        "Tecnicos":  43,
-        "Dias":  26,
-        "PromedioPorTecnico":  3.7,
-        "PromedioDiario":  6.12,
+        "Total":  16,
+        "Tecnicos":  12,
+        "Dias":  2,
+        "PromedioPorTecnico":  1.33,
+        "PromedioDiario":  8,
         "Codigos":  [
-                        "10302520231",
-                        "10303640032"
+                        "10302520231"
                     ]
     },
     {
         "Tipo":  "MODEM_F_W6_2x2",
         "nombre":  "Modem WiFi 6 (2x2)",
-        "Total":  72,
-        "Tecnicos":  33,
-        "Dias":  18,
-        "PromedioPorTecnico":  2.18,
-        "PromedioDiario":  4,
+        "Total":  13,
+        "Tecnicos":  12,
+        "Dias":  2,
+        "PromedioPorTecnico":  1.08,
+        "PromedioDiario":  6.5,
         "Codigos":  [
                         "10306100270"
                     ]
     },
     {
-        "Tipo":  "PROT_EMP_FO_NS",
-        "nombre":  "Protector de Empalme FO",
-        "Total":  69,
-        "Tecnicos":  19,
-        "Dias":  21,
-        "PromedioPorTecnico":  3.63,
-        "PromedioDiario":  3.29,
+        "Tipo":  "ROSETA_FO_NS",
+        "nombre":  "Roseta Fibra Optica",
+        "Total":  3,
+        "Tecnicos":  3,
+        "Dias":  2,
+        "PromedioPorTecnico":  1,
+        "PromedioDiario":  1.5,
         "Codigos":  [
-                        "10302520061",
-                        "10302520198"
+                        "10302520106"
                     ]
     },
     {
         "Tipo":  "MODEM_F_SVOZ_S",
         "nombre":  "MODEM_F_SVOZ_S",
-        "Total":  52,
-        "Tecnicos":  23,
-        "Dias":  19,
-        "PromedioPorTecnico":  2.26,
-        "PromedioDiario":  2.74,
-        "Codigos":  [
-                        "10306100215"
-                    ]
-    },
-    {
-        "Tipo":  "ROSETA_FO_NS",
-        "nombre":  "Roseta Fibra Optica",
-        "Total":  48,
-        "Tecnicos":  23,
-        "Dias":  24,
-        "PromedioPorTecnico":  2.09,
-        "PromedioDiario":  2,
-        "Codigos":  [
-                        "10302520106",
-                        "10302520199"
-                    ]
-    },
-    {
-        "Tipo":  "CABLE_PRE_CON",
-        "nombre":  "Cable Preconectorizado",
-        "Total":  2,
-        "Tecnicos":  2,
-        "Dias":  2,
-        "PromedioPorTecnico":  1,
-        "PromedioDiario":  1,
-        "Codigos":  [
-                        "10302520250"
-                    ]
-    },
-    {
-        "Tipo":  "SWITCH_FO_S",
-        "nombre":  "SWITCH_FO_S",
         "Total":  1,
         "Tecnicos":  1,
         "Dias":  1,
         "PromedioPorTecnico":  1,
         "PromedioDiario":  1,
         "Codigos":  [
-                        "10301196386"
+                        "10306100215"
                     ]
     }
 ]

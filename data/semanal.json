@@ -4,46 +4,11 @@
         "nombre":  "ABELARDO HIPOLITO VENEGAS HERNANDEZ",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  560,
-                              "diferencia":  560
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  89,
-                              "stock":  382,
-                              "diferencia":  293
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  15,
-                              "stock":  1138,
-                              "diferencia":  1123
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  60,
-                              "stock":  1101,
-                              "diferencia":  1041
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  234,
-                              "stock":  850,
-                              "diferencia":  616
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  0,
+                              "consumo":  12,
                               "stock":  850,
-                              "diferencia":  850
+                              "diferencia":  838
                           }
                       ]
     },
@@ -52,46 +17,11 @@
         "nombre":  "ALEJANDRO ENRIQUE LAGOS GONZALEZ",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  599,
-                              "diferencia":  599
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  48,
-                              "stock":  590,
-                              "diferencia":  542
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  52,
-                              "stock":  366,
-                              "diferencia":  314
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  68,
-                              "stock":  224,
-                              "diferencia":  156
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  88,
-                              "stock":  233,
-                              "diferencia":  145
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  1,
+                              "consumo":  10,
                               "stock":  233,
-                              "diferencia":  232
+                              "diferencia":  223
                           }
                       ]
     },
@@ -99,41 +29,6 @@
         "idca":  "2746",
         "nombre":  "ALEJANDRO NICOLAS PARA GOMEZ",
         "porSemana":  [
-                          {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  578,
-                              "diferencia":  578
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  0,
-                              "stock":  578,
-                              "diferencia":  578
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  0,
-                              "stock":  578,
-                              "diferencia":  578
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  0,
-                              "stock":  578,
-                              "diferencia":  578
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  0,
-                              "stock":  8,
-                              "diferencia":  8
-                          },
                           {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
@@ -148,46 +43,11 @@
         "nombre":  "ALEJANDRO SEBASTIAN CISTERNAS MARIN",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  422,
-                              "diferencia":  422
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  216,
-                              "stock":  497,
-                              "diferencia":  281
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  155,
-                              "stock":  137,
-                              "diferencia":  -18
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  412,
-                              "stock":  199,
-                              "diferencia":  -213
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  285,
-                              "stock":  1559,
-                              "diferencia":  1274
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  15,
+                              "consumo":  279,
                               "stock":  1559,
-                              "diferencia":  1544
+                              "diferencia":  1280
                           }
                       ]
     },
@@ -196,46 +56,11 @@
         "nombre":  "AUGUSTO ANDRES FUENTES TAPIA",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  30,
-                              "diferencia":  30
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  0,
-                              "stock":  30,
-                              "diferencia":  30
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  0,
-                              "stock":  0,
-                              "diferencia":  0
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  0,
-                              "stock":  0,
-                              "diferencia":  0
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  0,
-                              "stock":  0,
-                              "diferencia":  0
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  0,
+                              "consumo":  45,
                               "stock":  0,
-                              "diferencia":  0
+                              "diferencia":  -45
                           }
                       ]
     },
@@ -243,41 +68,6 @@
         "idca":  "28427",
         "nombre":  "BASTIAN IGNACIO RIOS MADRID",
         "porSemana":  [
-                          {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  320,
-                              "diferencia":  320
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  18,
-                              "stock":  187,
-                              "diferencia":  169
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  24,
-                              "stock":  1248,
-                              "diferencia":  1224
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  0,
-                              "stock":  1214,
-                              "diferencia":  1214
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  0,
-                              "stock":  1000,
-                              "diferencia":  1000
-                          },
                           {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
@@ -292,46 +82,11 @@
         "nombre":  "BENJAMIN ALFREDO MIRANDA IRARRAZABAL",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  186,
-                              "diferencia":  186
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  28,
-                              "stock":  228,
-                              "diferencia":  200
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  9,
-                              "stock":  210,
-                              "diferencia":  201
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  35,
-                              "stock":  187,
-                              "diferencia":  152
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  24,
-                              "stock":  150,
-                              "diferencia":  126
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  12,
+                              "consumo":  0,
                               "stock":  150,
-                              "diferencia":  138
+                              "diferencia":  150
                           }
                       ]
     },
@@ -340,46 +95,11 @@
         "nombre":  "CARLOS HERNAN MUNOZ MATUS",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  856,
-                              "diferencia":  856
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  384,
-                              "stock":  523,
-                              "diferencia":  139
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  420,
-                              "stock":  1291,
-                              "diferencia":  871
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  170,
-                              "stock":  684,
-                              "diferencia":  514
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  9,
-                              "stock":  1187,
-                              "diferencia":  1178
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  6,
+                              "consumo":  0,
                               "stock":  1187,
-                              "diferencia":  1181
+                              "diferencia":  1187
                           }
                       ]
     },
@@ -388,46 +108,11 @@
         "nombre":  "CHRISTOPHER PATRICK LISBOA BARRERA",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  321,
-                              "diferencia":  321
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  137,
-                              "stock":  357,
-                              "diferencia":  220
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  31,
-                              "stock":  99,
-                              "diferencia":  68
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  16,
-                              "stock":  76,
-                              "diferencia":  60
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  42,
-                              "stock":  219,
-                              "diferencia":  177
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  15,
+                              "consumo":  23,
                               "stock":  219,
-                              "diferencia":  204
+                              "diferencia":  196
                           }
                       ]
     },
@@ -436,46 +121,11 @@
         "nombre":  "CRISTIAN ANDRES VASQUEZ MUNOZ",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  464,
-                              "diferencia":  464
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  19,
-                              "stock":  182,
-                              "diferencia":  163
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  0,
-                              "stock":  104,
-                              "diferencia":  104
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  0,
-                              "stock":  104,
-                              "diferencia":  104
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  15,
-                              "stock":  938,
-                              "diferencia":  923
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  6,
+                              "consumo":  10,
                               "stock":  938,
-                              "diferencia":  932
+                              "diferencia":  928
                           }
                       ]
     },
@@ -484,46 +134,11 @@
         "nombre":  "CRISTIAN GUILLERMO GOLOTT ESCUDERO",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  586,
-                              "diferencia":  586
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  111,
-                              "stock":  464,
-                              "diferencia":  353
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  85,
-                              "stock":  697,
-                              "diferencia":  612
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  121,
-                              "stock":  558,
-                              "diferencia":  437
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  109,
-                              "stock":  1398,
-                              "diferencia":  1289
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  5,
+                              "consumo":  0,
                               "stock":  1398,
-                              "diferencia":  1393
+                              "diferencia":  1398
                           }
                       ]
     },
@@ -532,46 +147,11 @@
         "nombre":  "CRISTIAN NICOLAS SERRANO VELLAGAS",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  41,
-                              "diferencia":  41
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  55,
-                              "stock":  27,
-                              "diferencia":  -28
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  370,
-                              "stock":  854,
-                              "diferencia":  484
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  13,
-                              "stock":  491,
-                              "diferencia":  478
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  42,
-                              "stock":  116,
-                              "diferencia":  74
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  3,
+                              "consumo":  0,
                               "stock":  116,
-                              "diferencia":  113
+                              "diferencia":  116
                           }
                       ]
     },
@@ -580,46 +160,11 @@
         "nombre":  "DANIEL ALEXANDER RAMIREZ TORRES",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  609,
-                              "diferencia":  609
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  63,
-                              "stock":  216,
-                              "diferencia":  153
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  0,
-                              "stock":  231,
-                              "diferencia":  231
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  0,
-                              "stock":  231,
-                              "diferencia":  231
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  0,
-                              "stock":  278,
-                              "diferencia":  278
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  0,
+                              "consumo":  5,
                               "stock":  278,
-                              "diferencia":  278
+                              "diferencia":  273
                           }
                       ]
     },
@@ -627,41 +172,6 @@
         "idca":  "18331",
         "nombre":  "ESTEBAN DAVID ORTIZ FIGUEROA",
         "porSemana":  [
-                          {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  310,
-                              "diferencia":  310
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  59,
-                              "stock":  228,
-                              "diferencia":  169
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  46,
-                              "stock":  1400,
-                              "diferencia":  1354
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  328,
-                              "stock":  1344,
-                              "diferencia":  1016
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  24,
-                              "stock":  127,
-                              "diferencia":  103
-                          },
                           {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
@@ -676,46 +186,11 @@
         "nombre":  "FABIAN GONZALO SAAVEDRA VILCHES",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  473,
-                              "diferencia":  473
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  102,
-                              "stock":  615,
-                              "diferencia":  513
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  153,
-                              "stock":  295,
-                              "diferencia":  142
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  63,
-                              "stock":  187,
-                              "diferencia":  124
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  22,
-                              "stock":  131,
-                              "diferencia":  109
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  3,
+                              "consumo":  0,
                               "stock":  131,
-                              "diferencia":  128
+                              "diferencia":  131
                           }
                       ]
     },
@@ -724,46 +199,11 @@
         "nombre":  "FERNANDO ALEXIS HOLM MORALES",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  274,
-                              "diferencia":  274
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  161,
-                              "stock":  391,
-                              "diferencia":  230
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  27,
-                              "stock":  186,
-                              "diferencia":  159
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  336,
-                              "stock":  506,
-                              "diferencia":  170
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  213,
-                              "stock":  1254,
-                              "diferencia":  1041
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  309,
+                              "consumo":  460,
                               "stock":  1254,
-                              "diferencia":  945
+                              "diferencia":  794
                           }
                       ]
     },
@@ -772,46 +212,11 @@
         "nombre":  "FRANCISCO ERNESTO GUERRA GOMEZ",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  146,
-                              "diferencia":  146
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  70,
-                              "stock":  174,
-                              "diferencia":  104
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  22,
-                              "stock":  55,
-                              "diferencia":  33
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  95,
-                              "stock":  29,
-                              "diferencia":  -66
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  234,
-                              "stock":  174,
-                              "diferencia":  -60
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  1,
+                              "consumo":  37,
                               "stock":  174,
-                              "diferencia":  173
+                              "diferencia":  137
                           }
                       ]
     },
@@ -819,41 +224,6 @@
         "idca":  "22049",
         "nombre":  "FRANCO JOSUE DIAZ NUNEZ",
         "porSemana":  [
-                          {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  328,
-                              "diferencia":  328
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  14,
-                              "stock":  317,
-                              "diferencia":  303
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  342,
-                              "stock":  1085,
-                              "diferencia":  743
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  0,
-                              "stock":  6,
-                              "diferencia":  6
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  0,
-                              "stock":  5,
-                              "diferencia":  5
-                          },
                           {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
@@ -868,46 +238,11 @@
         "nombre":  "GONZALO ANDRES TAPIA VASCONCELO",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  381,
-                              "diferencia":  381
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  305,
-                              "stock":  459,
-                              "diferencia":  154
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  281,
-                              "stock":  735,
-                              "diferencia":  454
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  204,
-                              "stock":  557,
-                              "diferencia":  353
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  105,
-                              "stock":  122,
-                              "diferencia":  17
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  0,
+                              "consumo":  196,
                               "stock":  122,
-                              "diferencia":  122
+                              "diferencia":  -74
                           }
                       ]
     },
@@ -916,46 +251,11 @@
         "nombre":  "HECTOR DAVID AVALOS RUPCICH",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  760,
-                              "diferencia":  760
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  43,
-                              "stock":  708,
-                              "diferencia":  665
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  10,
-                              "stock":  672,
-                              "diferencia":  662
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  0,
-                              "stock":  614,
-                              "diferencia":  614
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  51,
-                              "stock":  594,
-                              "diferencia":  543
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  5,
+                              "consumo":  18,
                               "stock":  594,
-                              "diferencia":  589
+                              "diferencia":  576
                           }
                       ]
     },
@@ -964,46 +264,11 @@
         "nombre":  "HECTOR FERNANDO QUIROZ TORRES",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  590,
-                              "diferencia":  590
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  467,
-                              "stock":  781,
-                              "diferencia":  314
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  414,
-                              "stock":  1076,
-                              "diferencia":  662
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  405,
-                              "stock":  1231,
-                              "diferencia":  826
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  151,
-                              "stock":  2371,
-                              "diferencia":  2220
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  1,
+                              "consumo":  108,
                               "stock":  2371,
-                              "diferencia":  2370
+                              "diferencia":  2263
                           }
                       ]
     },
@@ -1012,46 +277,11 @@
         "nombre":  "HECTOR JOSE ORTIZ MARQUEZ",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  213,
-                              "diferencia":  213
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  30,
-                              "stock":  165,
-                              "diferencia":  135
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  12,
-                              "stock":  352,
-                              "diferencia":  340
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  12,
-                              "stock":  51,
-                              "diferencia":  39
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  49,
-                              "stock":  131,
-                              "diferencia":  82
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  2,
+                              "consumo":  60,
                               "stock":  131,
-                              "diferencia":  129
+                              "diferencia":  71
                           }
                       ]
     },
@@ -1059,41 +289,6 @@
         "idca":  "1855",
         "nombre":  "HECTOR LEONARDO MUNOZ MIRANDA",
         "porSemana":  [
-                          {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  420,
-                              "diferencia":  420
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  34,
-                              "stock":  308,
-                              "diferencia":  274
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  121,
-                              "stock":  1474,
-                              "diferencia":  1353
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  134,
-                              "stock":  1206,
-                              "diferencia":  1072
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  193,
-                              "stock":  627,
-                              "diferencia":  434
-                          },
                           {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
@@ -1108,46 +303,11 @@
         "nombre":  "HENRY MURIEL DIAZ TORRIJO",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  257,
-                              "diferencia":  257
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  23,
-                              "stock":  603,
-                              "diferencia":  580
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  34,
-                              "stock":  237,
-                              "diferencia":  203
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  27,
-                              "stock":  205,
-                              "diferencia":  178
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  31,
-                              "stock":  263,
-                              "diferencia":  232
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  5,
+                              "consumo":  0,
                               "stock":  263,
-                              "diferencia":  258
+                              "diferencia":  263
                           }
                       ]
     },
@@ -1156,46 +316,11 @@
         "nombre":  "IVAN ALEJANDRO CALDERON MUNOZ",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  1187,
-                              "diferencia":  1187
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  359,
-                              "stock":  835,
-                              "diferencia":  476
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  136,
-                              "stock":  2340,
-                              "diferencia":  2204
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  116,
-                              "stock":  2258,
-                              "diferencia":  2142
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  153,
-                              "stock":  1776,
-                              "diferencia":  1623
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  33,
+                              "consumo":  11,
                               "stock":  1776,
-                              "diferencia":  1743
+                              "diferencia":  1765
                           }
                       ]
     },
@@ -1203,41 +328,6 @@
         "idca":  "2421",
         "nombre":  "JAIME ALEJANDRO FIGUEROA PINO",
         "porSemana":  [
-                          {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  1347,
-                              "diferencia":  1347
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  351,
-                              "stock":  1726,
-                              "diferencia":  1375
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  269,
-                              "stock":  1615,
-                              "diferencia":  1346
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  261,
-                              "stock":  1324,
-                              "diferencia":  1063
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  163,
-                              "stock":  1489,
-                              "diferencia":  1326
-                          },
                           {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
@@ -1252,46 +342,11 @@
         "nombre":  "JAIR JESUS VALENCIA DIAZ",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  654,
-                              "diferencia":  654
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  128,
-                              "stock":  81,
-                              "diferencia":  -47
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  626,
-                              "stock":  252,
-                              "diferencia":  -374
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  336,
-                              "stock":  188,
-                              "diferencia":  -148
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  82,
-                              "stock":  816,
-                              "diferencia":  734
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  66,
+                              "consumo":  93,
                               "stock":  816,
-                              "diferencia":  750
+                              "diferencia":  723
                           }
                       ]
     },
@@ -1300,46 +355,11 @@
         "nombre":  "JONATHAN RICARDO HENRIQUEZ VENEGAS",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  626,
-                              "diferencia":  626
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  225,
-                              "stock":  843,
-                              "diferencia":  618
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  23,
-                              "stock":  480,
-                              "diferencia":  457
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  145,
-                              "stock":  446,
-                              "diferencia":  301
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  24,
-                              "stock":  283,
-                              "diferencia":  259
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  2,
+                              "consumo":  4,
                               "stock":  283,
-                              "diferencia":  281
+                              "diferencia":  279
                           }
                       ]
     },
@@ -1348,46 +368,11 @@
         "nombre":  "JORGE EDUARDO JORQUERA FLORES",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  151,
-                              "diferencia":  151
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  45,
-                              "stock":  157,
-                              "diferencia":  112
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  134,
-                              "stock":  741,
-                              "diferencia":  607
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  65,
-                              "stock":  779,
-                              "diferencia":  714
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  56,
-                              "stock":  439,
-                              "diferencia":  383
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  16,
+                              "consumo":  19,
                               "stock":  439,
-                              "diferencia":  423
+                              "diferencia":  420
                           }
                       ]
     },
@@ -1396,46 +381,11 @@
         "nombre":  "JORGE RENE RAMIREZ DE LA BARRA",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  341,
-                              "diferencia":  341
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  16,
-                              "stock":  628,
-                              "diferencia":  612
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  117,
-                              "stock":  1274,
-                              "diferencia":  1157
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  633,
-                              "stock":  903,
-                              "diferencia":  270
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  22,
-                              "stock":  202,
-                              "diferencia":  180
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  0,
+                              "consumo":  212,
                               "stock":  202,
-                              "diferencia":  202
+                              "diferencia":  -10
                           }
                       ]
     },
@@ -1444,46 +394,11 @@
         "nombre":  "JOSE GERARDO CORNEJO GARRIDO",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  854,
-                              "diferencia":  854
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  175,
-                              "stock":  330,
-                              "diferencia":  155
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  141,
-                              "stock":  245,
-                              "diferencia":  104
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  22,
-                              "stock":  351,
-                              "diferencia":  329
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  358,
-                              "stock":  696,
-                              "diferencia":  338
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  0,
+                              "consumo":  213,
                               "stock":  696,
-                              "diferencia":  696
+                              "diferencia":  483
                           }
                       ]
     },
@@ -1492,46 +407,11 @@
         "nombre":  "JOSE LUIS MUNOZ RAMOS",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  967,
-                              "diferencia":  967
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  33,
-                              "stock":  1022,
-                              "diferencia":  989
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  95,
-                              "stock":  888,
-                              "diferencia":  793
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  11,
-                              "stock":  643,
-                              "diferencia":  632
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  10,
-                              "stock":  541,
-                              "diferencia":  531
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  36,
+                              "consumo":  1,
                               "stock":  541,
-                              "diferencia":  505
+                              "diferencia":  540
                           }
                       ]
     },
@@ -1540,46 +420,11 @@
         "nombre":  "JOSE MANUEL SEPULVEDA ROJAS",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  478,
-                              "diferencia":  478
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  85,
-                              "stock":  317,
-                              "diferencia":  232
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  0,
-                              "stock":  1,
-                              "diferencia":  1
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  0,
-                              "stock":  1,
-                              "diferencia":  1
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  193,
-                              "stock":  1366,
-                              "diferencia":  1173
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  161,
+                              "consumo":  24,
                               "stock":  1366,
-                              "diferencia":  1205
+                              "diferencia":  1342
                           }
                       ]
     },
@@ -1587,41 +432,6 @@
         "idca":  "622",
         "nombre":  "JUAN CARLOS TAPIA GOMEZ",
         "porSemana":  [
-                          {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  419,
-                              "diferencia":  419
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  0,
-                              "stock":  419,
-                              "diferencia":  419
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  0,
-                              "stock":  419,
-                              "diferencia":  419
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  0,
-                              "stock":  419,
-                              "diferencia":  419
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  0,
-                              "stock":  419,
-                              "diferencia":  419
-                          },
                           {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
@@ -1636,46 +446,11 @@
         "nombre":  "JUAN ESTEBAN MARTINEZ LOCK",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  333,
-                              "diferencia":  333
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  348,
-                              "stock":  503,
-                              "diferencia":  155
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  14,
-                              "stock":  425,
-                              "diferencia":  411
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  18,
-                              "stock":  256,
-                              "diferencia":  238
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  53,
-                              "stock":  804,
-                              "diferencia":  751
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  7,
+                              "consumo":  6,
                               "stock":  804,
-                              "diferencia":  797
+                              "diferencia":  798
                           }
                       ]
     },
@@ -1684,46 +459,11 @@
         "nombre":  "JUAN HERIBERTO VARGAS ALARCON",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  505,
-                              "diferencia":  505
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  289,
-                              "stock":  531,
-                              "diferencia":  242
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  26,
-                              "stock":  239,
-                              "diferencia":  213
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  26,
-                              "stock":  208,
-                              "diferencia":  182
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  19,
-                              "stock":  189,
-                              "diferencia":  170
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  7,
+                              "consumo":  10,
                               "stock":  189,
-                              "diferencia":  182
+                              "diferencia":  179
                           }
                       ]
     },
@@ -1732,46 +472,11 @@
         "nombre":  "JUAN JOSE MARCANO GONZALEZ",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  249,
-                              "diferencia":  249
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  44,
-                              "stock":  222,
-                              "diferencia":  178
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  67,
-                              "stock":  1204,
-                              "diferencia":  1137
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  45,
-                              "stock":  1138,
-                              "diferencia":  1093
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  557,
-                              "stock":  491,
-                              "diferencia":  -66
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  0,
+                              "consumo":  9,
                               "stock":  491,
-                              "diferencia":  491
+                              "diferencia":  482
                           }
                       ]
     },
@@ -1780,46 +485,11 @@
         "nombre":  "LUIS ALFONSO VALLEJO GARCIA",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  1,
-                              "stock":  350,
-                              "diferencia":  349
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  0,
-                              "stock":  577,
-                              "diferencia":  577
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  0,
-                              "stock":  5,
-                              "diferencia":  5
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  1,
-                              "stock":  5,
-                              "diferencia":  4
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  30,
-                              "stock":  262,
-                              "diferencia":  232
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  5,
+                              "consumo":  63,
                               "stock":  262,
-                              "diferencia":  257
+                              "diferencia":  199
                           }
                       ]
     },
@@ -1828,46 +498,11 @@
         "nombre":  "MANUEL DARIO JELDES ARANCIBIA",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  155,
-                              "diferencia":  155
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  22,
-                              "stock":  1082,
-                              "diferencia":  1060
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  180,
-                              "stock":  325,
-                              "diferencia":  145
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  51,
-                              "stock":  135,
-                              "diferencia":  84
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  44,
-                              "stock":  1193,
-                              "diferencia":  1149
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  4,
+                              "consumo":  3,
                               "stock":  1193,
-                              "diferencia":  1189
+                              "diferencia":  1190
                           }
                       ]
     },
@@ -1876,46 +511,11 @@
         "nombre":  "MARCO MANUEL VEGA VEGA",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  632,
-                              "diferencia":  632
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  283,
-                              "stock":  441,
-                              "diferencia":  158
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  322,
-                              "stock":  1380,
-                              "diferencia":  1058
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  488,
-                              "stock":  1484,
-                              "diferencia":  996
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  175,
-                              "stock":  442,
-                              "diferencia":  267
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  0,
+                              "consumo":  39,
                               "stock":  442,
-                              "diferencia":  442
+                              "diferencia":  403
                           }
                       ]
     },
@@ -1924,46 +524,11 @@
         "nombre":  "MATIAS HERNAN VILLALOBOS RAMOS",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  546,
-                              "diferencia":  546
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  295,
-                              "stock":  367,
-                              "diferencia":  72
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  87,
-                              "stock":  135,
-                              "diferencia":  48
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  70,
-                              "stock":  803,
-                              "diferencia":  733
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  189,
-                              "stock":  194,
-                              "diferencia":  5
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  207,
+                              "consumo":  0,
                               "stock":  194,
-                              "diferencia":  -13
+                              "diferencia":  194
                           }
                       ]
     },
@@ -1972,46 +537,11 @@
         "nombre":  "MATIAS RODRIGO MONTECINOS POZO",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  330,
-                              "diferencia":  330
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  219,
-                              "stock":  483,
-                              "diferencia":  264
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  49,
-                              "stock":  173,
-                              "diferencia":  124
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  132,
-                              "stock":  113,
-                              "diferencia":  -19
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  178,
-                              "stock":  1127,
-                              "diferencia":  949
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  1,
+                              "consumo":  6,
                               "stock":  1127,
-                              "diferencia":  1126
+                              "diferencia":  1121
                           }
                       ]
     },
@@ -2020,46 +550,11 @@
         "nombre":  "MAURICIO RODOLFO ASTORGA HERRERA",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  834,
-                              "diferencia":  834
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  74,
-                              "stock":  579,
-                              "diferencia":  505
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  276,
-                              "stock":  247,
-                              "diferencia":  -29
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  11,
-                              "stock":  247,
-                              "diferencia":  236
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  35,
-                              "stock":  1147,
-                              "diferencia":  1112
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  0,
+                              "consumo":  5,
                               "stock":  1147,
-                              "diferencia":  1147
+                              "diferencia":  1142
                           }
                       ]
     },
@@ -2067,41 +562,6 @@
         "idca":  "2495",
         "nombre":  "NESTOR FABIAN PASTEN ALARCON",
         "porSemana":  [
-                          {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  2,
-                              "diferencia":  2
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  0,
-                              "stock":  2,
-                              "diferencia":  2
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  0,
-                              "stock":  2,
-                              "diferencia":  2
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  0,
-                              "stock":  2,
-                              "diferencia":  2
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  0,
-                              "stock":  2,
-                              "diferencia":  2
-                          },
                           {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
@@ -2116,46 +576,11 @@
         "nombre":  "OSCAR ANDRES JOFRE LE CERF",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  1044,
-                              "diferencia":  1044
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  227,
-                              "stock":  812,
-                              "diferencia":  585
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  115,
-                              "stock":  526,
-                              "diferencia":  411
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  16,
-                              "stock":  148,
-                              "diferencia":  132
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  18,
-                              "stock":  282,
-                              "diferencia":  264
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  1,
+                              "consumo":  265,
                               "stock":  282,
-                              "diferencia":  281
+                              "diferencia":  17
                           }
                       ]
     },
@@ -2163,41 +588,6 @@
         "idca":  "8387",
         "nombre":  "PATRICIO CANALES GEVE",
         "porSemana":  [
-                          {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  349,
-                              "diferencia":  349
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  0,
-                              "stock":  348,
-                              "diferencia":  348
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  0,
-                              "stock":  0,
-                              "diferencia":  0
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  0,
-                              "stock":  0,
-                              "diferencia":  0
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  0,
-                              "stock":  0,
-                              "diferencia":  0
-                          },
                           {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
@@ -2212,46 +602,11 @@
         "nombre":  "PATRICIO EDUARDO DELANO SCHWAIGER",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  177,
-                              "diferencia":  177
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  41,
-                              "stock":  121,
-                              "diferencia":  80
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  30,
-                              "stock":  61,
-                              "diferencia":  31
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  61,
-                              "stock":  14,
-                              "diferencia":  -47
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  102,
-                              "stock":  45,
-                              "diferencia":  -57
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  25,
+                              "consumo":  42,
                               "stock":  45,
-                              "diferencia":  20
+                              "diferencia":  3
                           }
                       ]
     },
@@ -2260,46 +615,11 @@
         "nombre":  "PEDRO ISAIAS CONCHA JORQUERA",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  101,
-                              "diferencia":  101
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  422,
-                              "stock":  489,
-                              "diferencia":  67
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  61,
-                              "stock":  188,
-                              "diferencia":  127
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  86,
-                              "stock":  108,
-                              "diferencia":  22
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  43,
-                              "stock":  144,
-                              "diferencia":  101
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  62,
+                              "consumo":  0,
                               "stock":  144,
-                              "diferencia":  82
+                              "diferencia":  144
                           }
                       ]
     },
@@ -2308,46 +628,11 @@
         "nombre":  "PROPHETE GABRIEL",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  167,
-                              "diferencia":  167
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  57,
-                              "stock":  257,
-                              "diferencia":  200
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  56,
-                              "stock":  1141,
-                              "diferencia":  1085
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  16,
-                              "stock":  1035,
-                              "diferencia":  1019
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  2,
-                              "stock":  1792,
-                              "diferencia":  1790
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  0,
+                              "consumo":  215,
                               "stock":  1792,
-                              "diferencia":  1792
+                              "diferencia":  1577
                           }
                       ]
     },
@@ -2356,46 +641,11 @@
         "nombre":  "RICHARDS ANTONIO CRUZ CUEVAS",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  598,
-                              "diferencia":  598
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  4,
-                              "stock":  401,
-                              "diferencia":  397
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  53,
-                              "stock":  281,
-                              "diferencia":  228
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  51,
-                              "stock":  256,
-                              "diferencia":  205
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  19,
-                              "stock":  207,
-                              "diferencia":  188
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  0,
+                              "consumo":  11,
                               "stock":  207,
-                              "diferencia":  207
+                              "diferencia":  196
                           }
                       ]
     },
@@ -2403,41 +653,6 @@
         "idca":  "18373",
         "nombre":  "SANTIAGO EMILIO ANGEL ARIAS",
         "porSemana":  [
-                          {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  640,
-                              "diferencia":  640
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  29,
-                              "stock":  507,
-                              "diferencia":  478
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  315,
-                              "stock":  2125,
-                              "diferencia":  1810
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  15,
-                              "stock":  1930,
-                              "diferencia":  1915
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  401,
-                              "stock":  1378,
-                              "diferencia":  977
-                          },
                           {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
@@ -2452,46 +667,11 @@
         "nombre":  "SEBASTIAN ANDRES SANCHEZ CAYUQUEO",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  482,
-                              "diferencia":  482
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  40,
-                              "stock":  447,
-                              "diferencia":  407
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  37,
-                              "stock":  222,
-                              "diferencia":  185
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  27,
-                              "stock":  142,
-                              "diferencia":  115
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  27,
-                              "stock":  33,
-                              "diferencia":  6
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  9,
+                              "consumo":  4,
                               "stock":  33,
-                              "diferencia":  24
+                              "diferencia":  29
                           }
                       ]
     },
@@ -2500,46 +680,11 @@
         "nombre":  "WILFRED RENE ROCCO ZUNIGA",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  249,
-                              "diferencia":  249
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  155,
-                              "stock":  140,
-                              "diferencia":  -15
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  28,
-                              "stock":  137,
-                              "diferencia":  109
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  25,
-                              "stock":  84,
-                              "diferencia":  59
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  141,
-                              "stock":  1265,
-                              "diferencia":  1124
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  2,
+                              "consumo":  0,
                               "stock":  1265,
-                              "diferencia":  1263
+                              "diferencia":  1265
                           }
                       ]
     },
@@ -2548,46 +693,11 @@
         "nombre":  "YUSSEF ALI SAT PINO",
         "porSemana":  [
                           {
-                              "desde":  "26-10-2026",
-                              "hasta":  "01-11-2026",
-                              "consumo":  0,
-                              "stock":  525,
-                              "diferencia":  525
-                          },
-                          {
-                              "desde":  "02-11-2026",
-                              "hasta":  "08-11-2026",
-                              "consumo":  428,
-                              "stock":  809,
-                              "diferencia":  381
-                          },
-                          {
-                              "desde":  "09-11-2026",
-                              "hasta":  "15-11-2026",
-                              "consumo":  16,
-                              "stock":  909,
-                              "diferencia":  893
-                          },
-                          {
-                              "desde":  "16-11-2026",
-                              "hasta":  "22-11-2026",
-                              "consumo":  20,
-                              "stock":  690,
-                              "diferencia":  670
-                          },
-                          {
-                              "desde":  "23-11-2026",
-                              "hasta":  "29-11-2026",
-                              "consumo":  159,
-                              "stock":  1229,
-                              "diferencia":  1070
-                          },
-                          {
                               "desde":  "30-11-2026",
                               "hasta":  "06-12-2026",
-                              "consumo":  0,
+                              "consumo":  78,
                               "stock":  1229,
-                              "diferencia":  1229
+                              "diferencia":  1151
                           }
                       ]
     }

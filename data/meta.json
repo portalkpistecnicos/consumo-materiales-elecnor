@@ -1,11 +1,11 @@
 {
     "periodo":  {
                     "desde":  "01-12-2026",
-                    "hasta":  "07-12-2026",
-                    "dias":  7
+                    "hasta":  "12-12-2026",
+                    "dias":  11
                 },
-    "tecnicosActivos":  45,
-    "generado":  "12-12-2026 11:01",
+    "tecnicosActivos":  46,
+    "generado":  "15-12-2026 11:02",
     "stock":  {
                   "fecha":  "27-11-2026",
                   "turno":  "AM",
